@@ -98,6 +98,7 @@ jobs:
             -backend-config="storage_account_name=${{ vars.TFSTATE_STORAGE_ACCOUNT }}" \
             -backend-config="container_name=${{ vars.TFSTATE_CONTAINER }}" \
             -backend-config="key=${{ env.TF_STATE_KEY }}"
+            -backend-config="use_azuread_auth=true"
 
       - name: Terraform plan
         working-directory: ${{ env.TF_WORKING_DIR }}
